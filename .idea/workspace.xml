@@ -4,10 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9fa1111-075e-4524-ba79-c81939d32e55" name="Changes" comment="Initial setup">
+    <list default="true" id="b9fa1111-075e-4524-ba79-c81939d32e55" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.env-example" beforeDir="false" afterPath="$PROJECT_DIR$/.env-example" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/prompts.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/prompts.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/story_generator.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/story_generator.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/routers/job.py" beforeDir="false" afterPath="$PROJECT_DIR$/routers/job.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/routers/story.py" beforeDir="false" afterPath="$PROJECT_DIR$/routers/story.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/schemas/job.py" beforeDir="false" afterPath="$PROJECT_DIR$/schemas/job.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/schemas/story.py" beforeDir="false" afterPath="$PROJECT_DIR$/schemas/story.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,11 +46,12 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.config.executor": "Run",
     "Python.main.executor": "Run",
     "Python.story.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "feature/add-routes",
+    "git-widget-placeholder": "feature/story-generator",
     "last_opened_file_path": "/Users/yakivpetryk/PycharmProjects/Choose-your-own-adventure"
   }
 }]]></component>
@@ -82,7 +91,15 @@
       <option name="project" value="LOCAL" />
       <updated>1755707182223</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1755720090394</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1755720090394</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -98,6 +115,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial setup" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial setup" />
+    <MESSAGE value="WIP" />
+    <option name="LAST_COMMIT_MESSAGE" value="WIP" />
   </component>
 </project>
