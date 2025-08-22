@@ -11,7 +11,7 @@ from schemas.job import StoryJobResponse
 router = APIRouter(prefix='/jobs', tags=['jobs'])
 
 @router.get('/{job_id}', response_model=StoryJobResponse)
-def get_job(job_id:int, db: Session= Depends(get_db)):
+def get_job(job_id:str, db: Session= Depends(get_db)):
     job = db.query(StoryJob).filter(StoryJob.job_id == job_id).first()
 
     if not job:
